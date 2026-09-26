@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal institucional de la I.E. José Santos Figueroa de San José de Secce, Santillana, Huanta, Ayacucho.">
+    <meta name="keywords" content="I.E. José Santos Figueroa, San José de Secce, Santillana, Huanta, Ayacucho, educación, colegio, secundaria">
+    <meta name="author" content="I.E. José Santos Figueroa">
+
+    <!-- Open Graph para Redes Sociales -->
+    <meta property="og:title" content="I.E. José Santos Figueroa | San José de Secce">
+    <meta property="og:description" content="Educación que transforma, identidad que nos une y valores que construyen nuestro futuro.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/logo.png">
+
+    <title>I.E. José Santos Figueroa | San José de Secce</title>
+
+    <!-- =====================================================
+         BOOTSTRAP
+    ====================================================== -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- =====================================================
+         ICONOS
+    ====================================================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- =====================================================
+         ESTILOS PRINCIPALES
+    ====================================================== -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         PRELOADER
+    ====================================================== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <img src="img/logo.png" alt="Logo I.E. José Santos Figueroa" class="preloader-logo">
+            <div class="preloader-spinner"></div>
+            <span>I.E. JOSÉ SANTOS FIGUEROA</span>
+        </div>
+    </div>
+
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <!-- LOGO -->
+            <a href="#inicio" class="navbar-brand brand-wrapper" aria-label="Volver al inicio">
+                <img src="img/logo.png" alt="Logo I.E. José Santos Figueroa" class="brand-logo">
+                <div class="brand-text">
+                    <strong>JOSÉ SANTOS</strong>
+                    <span>FIGUEROA</span>
+                </div>
+            </a>
+
+            <!-- BOTÓN MÓVIL -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon">
+                    <i class="fa-solid fa-bars"></i>
+                </span>
+            </button>
+
+            <!-- MENÚ -->
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#nosotros">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#historia">Historia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#educacion">Educación</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#identidad">Identidad</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#actividades">Actividades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item nav-button-item">
+                        <a href="#informacion" class="nav-button">
+                            <i class="fa-solid fa-circle-info"></i> Información
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =====================================================
+         HERO / INICIO
+    ====================================================== -->
+    <header id="inicio" class="hero-section">
+        <!-- IMAGEN DE FONDO -->
+        <div class="hero-background">
+            <img src="img/colegio.jpg" alt="Institución Educativa José Santos Figueroa">
+        </div>
+
+        <!-- OSCURECIMIENTO -->
+        <div class="hero-overlay"></div>
+
+        <!-- MARCA DE AGUA -->
+        <img src="img/marca-agua.png" alt="" class="hero-watermark" aria-hidden="true">
+
+        <div class="container hero-container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <span class="hero-badge-dot"></span>
+                            INSTITUCIÓN EDUCATIVA
+                        </div>
+
+                        <h1 class="hero-title">
+                            <span>JOSÉ SANTOS</span>
+                            <strong>FIGUEROA</strong>
+                        </h1>
+
+                        <div class="hero-line"></div>
+
+                        <p class="hero-description">
+                            Educación que transforma, identidad que nos une y valores que construyen nuestro futuro.
+                        </p>
+
+                        <div class="hero-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>San José de Secce · Santillana · Huanta · Ayacucho</span>
+                        </div>
+
+                        <div class="hero-actions">
+                            <a href="#nosotros" class="btn-main">
+                                <span>Conócenos</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="#contacto" class="btn-secondary">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Contáctanos</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA HERO -->
+                <div class="col-lg-4 d-none d-lg-block">
+                    <div class="hero-card glass-card">
+                        <div class="hero-card-logo">
+                            <img src="img/logo.png" alt="Escudo institucional">
+                        </div>
+                        <span class="hero-card-label">NUESTRA INSTITUCIÓN</span>
+                        <h3>Formando estudiantes para transformar su comunidad.</h3>
+                        <div class="hero-card-divider"></div>
+                        <div class="hero-card-info">
+                            <div>
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <span>Educación<br>Secundaria</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-school"></i>
+                                <span>Jornada<br>Escolar Completa</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- INDICADOR SCROLL -->
+        <a href="#nosotros" class="scroll-indicator" aria-label="Desplazarse hacia abajo">
+            <span>DESCUBRE MÁS</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </header>
+
+    <!-- =====================================================
+         NOSOTROS
+    ====================================================== -->
+    <section id="nosotros" class="section section-about">
+        <img src="img/marca-agua.png" loading="lazy" alt="" class="section-watermark" aria-hidden="true">
+
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="section-label">SOBRE NOSOTROS</span>
+                <h2>Una institución <span>con identidad.</span></h2>
+                <p>Somos una comunidad educativa comprometida con la formación integral de nuestros estudiantes.</p>
+            </div>
+
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal">
+                    <div class="about-image">
+                        <img src="img/fachada.jpg" loading="lazy" alt="Fachada de la I.E. José Santos Figueroa">
+                        <div class="about-image-badge">
+                            <strong>1982</strong>
+                            <span>Desde nuestra<br>creación</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 reveal">
+                    <div class="about-content">
+                        <span class="content-number">01</span>
+                        <h3>Educación con propósito, cultura e identidad.</h3>
+                        <p>La Institución Educativa José Santos Figueroa desarrolla su labor educativa en el centro poblado de San José de Secce, distrito de Santillana, provincia de Huanta, Ayacucho.</p>
+                        <p>Nuestra comunidad educativa promueve el desarrollo de conocimientos, capacidades, valores e identidad cultural, fortaleciendo la participación de estudiantes, docentes, familias y comunidad.</p>
+
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fa-solid fa-book-open"></i>
+                                </div>
+                                <div>
+                                    <strong>Formación integral</strong>
+                                    <span>Desarrollo académico y personal.</span>
+                                </div>
+                            </div>
+
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fa-solid fa-people-group"></i>
+                                </div>
+                                <div>
+                                    <strong>Comunidad educativa</strong>
+                                    <span>Trabajo colaborativo y participación.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         DATOS INSTITUCIONALES
+    ====================================================== -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6 col-lg-3 reveal">
+                    <div class="stat-card">
+                        <span class="stat-number">1982</span>
+                        <span class="stat-title">Año de creación</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 reveal">
+                    <div class="stat-card">
+                        <span class="stat-number">EBR</span>
+                        <span class="stat-title">Educación básica regular</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 reveal">
+                    <div class="stat-card">
+                        <span class="stat-number">JEC</span>
+                        <span class="stat-title">Jornada escolar completa</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 reveal">
+                    <div class="stat-card">
+                        <span class="stat-number">EIB</span>
+                        <span class="stat-title">Educación intercultural bilingüe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         MISIÓN Y VISIÓN
+    ====================================================== -->
+    <section id="mision" class="section section-mission">
+        <img src="img/marca-agua.png" loading="lazy" alt="" class="section-watermark section-watermark-right" aria-hidden="true">
+
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="section-label">NUESTRO PROPÓSITO</span>
+                <h2>Misión y <span>Visión</span></h2>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- MISIÓN -->
+                <div class="col-lg-5 reveal">
+                    <article class="mission-card">
+                        <div class="mission-icon">
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <span class="card-label">NUESTRA MISIÓN</span>
+                        <h3>Formar para la vida</h3>
+                        <p>Brindar una educación integral, intercultural e inclusiva que contribuya al desarrollo de competencias, valores, identidad y pensamiento crítico en nuestros estudiantes.</p>
+                    </article>
+                </div>
+
+                <!-- VISIÓN -->
+                <div class="col-lg-5 reveal">
+                    <article class="mission-card mission-card-dark">
+                        <div class="mission-icon">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <span class="card-label">NUESTRA VISIÓN</span>
+                        <h3>Construir un futuro mejor</h3>
+                        <p>Ser una institución educativa reconocida por la formación de estudiantes competentes, responsables, identificados con su cultura y comprometidos con el desarrollo de su comunidad.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         HISTORIA
+    ====================================================== -->
+    <section id="historia" class="section section-history">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="section-label">NUESTRA HISTORIA</span>
+                <h2>Una historia que <span>continúa.</span></h2>
+                <p>Conoce algunos momentos importantes de nuestra trayectoria institucional.</p>
+            </div>
+
+            <div class="history-timeline">
+                <!-- 1982 -->
+                <div class="history-item reveal">
+                    <div class="history-year">1982</div>
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <span>01 DE ABRIL</span>
+                        <h3>Creación de la institución</h3>
+                        <p>La institución educativa fue creada mediante R.D.R. N.° 0091, con fecha 1 de abril de 1982.</p>
+                    </div>
+                </div>
+
+                <!-- 1985 -->
+                <div class="history-item reveal">
+                    <div class="history-year">1985</div>
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <span>IDENTIDAD</span>
+                        <h3>Adopción del nombre institucional</h3>
+                        <p>La institución adopta el nombre José Santos Figueroa, fortaleciendo su identidad dentro de la comunidad.</p>
+                    </div>
+                </div>
+
+                <!-- 2011 -->
+                <div class="history-item reveal">
+                    <div class="history-year">2011</div>
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <span>INFRAESTRUCTURA</span>
+                        <h3>Nueva etapa institucional</h3>
+                        <p>Se inicia una nueva etapa para la comunidad educativa con el fortalecimiento de su infraestructura y espacios educativos.</p>
+                    </div>
+                </div>
+
+                <!-- 2015 -->
+                <div class="history-item reveal">
+                    <div class="history-year">2015</div>
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <span>JEC</span>
+                        <h3>Jornada Escolar Completa</h3>
+                        <p>La institución forma parte del modelo de Jornada Escolar Completa, ampliando oportunidades para el aprendizaje.</p>
+                    </div>
+                </div>
+
+                <!-- ACTUALIDAD -->
+                <div class="history-item reveal">
+                    <div class="history-year">HOY</div>
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <span>PRESENTE</span>
+                        <h3>Una comunidad que sigue avanzando</h3>
+                        <p>Continuamos trabajando por una educación de calidad, fortaleciendo la identidad, innovación, tecnología y participación de nuestra comunidad educativa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         PROPUESTA EDUCATIVA
+    ====================================================== -->
+    <section id="educacion" class="section section-education">
+        <img src="img/marca-agua.png" loading="lazy" alt="" class="section-watermark" aria-hidden="true">
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="section-label">EDUCACIÓN</span>
+                <h2>Nuestra propuesta <span>educativa.</span></h2>
+                <p>Una educación orientada al desarrollo integral y al aprendizaje significativo.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- TARJETAS EDUCATIVAS -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="education-card">
+                        <div class="education-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <span>01</span>
+                        <h3>Formación integral</h3>
+                        <p>Promovemos el desarrollo de conocimientos, habilidades, valores y actitudes para enfrentar los desafíos de la vida.</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="education-card">
+                        <div class="education-icon"><i class="fa-solid fa-language"></i></div>
+                        <span>02</span>
+                        <h3>Interculturalidad</h3>
+                        <p>Fortalecemos el respeto por nuestra cultura, lengua, tradiciones y diversidad.</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="education-card">
+                        <div class="education-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <span>03</span>
+                        <h3>Tecnología e innovación</h3>
+                        <p>Incorporamos herramientas tecnológicas para fortalecer los procesos de enseñanza y aprendizaje.</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="education-card">
+                        <div class="education-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <span>04</span>
+                        <h3>Creatividad</h3>
+                        <p>Impulsamos la creatividad, la investigación y la capacidad de nuestros estudiantes para resolver problemas.</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="education-card">
+                        <div class="education-icon"><i class="fa-solid fa-people-arrows"></i></div>
+                        <span>05</span>
+                        <h3>Convivencia</h3>
+                        <p>Fomentamos relaciones basadas en el respeto, diálogo, responsabilidad y solidaridad.</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="education-card">
+                        <div class="education-icon"><i class="fa-solid fa-seedling"></i></div>
+                        <span>06</span>
+                        <h3>Compromiso ambiental</h3>
+                        <p>Promovemos el cuidado del ambiente y la responsabilidad con nuestro entorno.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         IDENTIDAD
+    ====================================================== -->
+    <section id="identidad" class="section section-identity">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 reveal">
+                    <div class="identity-logo">
+                        <div class="identity-logo-ring"></div>
+                        <img src="img/logo.png" loading="lazy" alt="Logo institucional">
+                    </div>
+                </div>
+
+                <div class="col-lg-7 reveal">
+                    <div class="identity-content">
+                        <span class="section-label">NUESTRA IDENTIDAD</span>
+                        <h2>Orgullo de pertenecer a nuestra <span>comunidad.</span></h2>
+                        <p>Nuestra identidad se construye a partir de la historia, cultura, lengua, valores y experiencias compartidas por nuestra comunidad educativa.</p>
+
+                        <div class="identity-list">
+                            <div class="identity-item">
+                                <i class="fa-solid fa-check"></i>
+                                <div>
+                                    <strong>Cultura</strong>
+                                    <span>Valoramos nuestras raíces y tradiciones.</span>
+                                </div>
+                            </div>
+                            <div class="identity-item">
+                                <i class="fa-solid fa-check"></i>
+                                <div>
+                                    <strong>Valores</strong>
+                                    <span>Promovemos respeto, responsabilidad y solidaridad.</span>
+                                </div>
+                            </div>
+                            <div class="identity-item">
+                                <i class="fa-solid fa-check"></i>
+                                <div>
+                                    <strong>Comunidad</strong>
+                                    <span>Trabajamos juntos por objetivos comunes.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         ACTIVIDADES
+    ====================================================== -->
+    <section id="actividades" class="section section-activities">
+        <img src="img/marca-agua.png" loading="lazy" alt="" class="section-watermark section-watermark-right" aria-hidden="true">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="section-label">VIDA INSTITUCIONAL</span>
+                <h2>Aprendemos también <span>haciendo.</span></h2>
+                <p>Las actividades fortalecen la convivencia, creatividad, identidad y participación.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <img src="img/estudiantes.jpg" loading="lazy" alt="Actividades de estudiantes">
+                            <span class="activity-tag">CULTURA</span>
+                        </div>
+                        <div class="activity-body">
+                            <span class="activity-number">01</span>
+                            <h3>Identidad y cultura</h3>
+                            <p>Actividades que permiten valorar nuestras costumbres, lengua e identidad.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            
+                            <img src="img/juego.jpg" loading="lazy" alt="Actividades de estudiantes">
+                            <span>ACTIVIDADES DEPORTIVAS</span>
+                        </div>
+                        <div class="activity-body">
+                            <span class="activity-number">02</span>
+                            <h3>Deporte y convivencia</h3>
+                            <p>El deporte fortalece el trabajo en equipo, disciplina y convivencia saludable.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <img src="img/medio.jpg" loading="lazy" alt="Actividades de estudiantes">
+                            <span>AMBIENTE</span>
+                        </div>
+                        <div class="activity-body">
+                            <span class="activity-number">03</span>
+                            <h3>Cuidado del ambiente</h3>
+                            <p>Desarrollamos acciones para proteger y valorar nuestro entorno.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         INFORMACIÓN INSTITUCIONAL
+    ====================================================== -->
+    <section id="informacion" class="section section-information">
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="section-label">INFORMACIÓN</span>
+                <h2>Datos <span>institucionales.</span></h2>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-school"></i>
+                        <div>
+                            <span>Institución</span>
+                            <strong>I.E. José Santos Figueroa</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Ubicación</span>
+                            <strong>San José de Secce</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-map"></i>
+                        <div>
+                            <span>Distrito</span>
+                            <strong>Santillana</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <div>
+                            <span>Provincia</span>
+                            <strong>Huanta</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <div>
+                            <span>Departamento</span>
+                            <strong>Ayacucho</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-id-card"></i>
+                        <div>
+                            <span>Código Modular</span>
+                            <strong>0593293</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-building"></i>
+                        <div>
+                            <span>Código de Local</span>
+                            <strong>205959</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <span>Nivel</span>
+                            <strong>Educación Secundaria</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="info-card">
+                        <i class="fa-solid fa-language"></i>
+                        <div>
+                            <span>Lengua originaria</span>
+                            <strong>Quechua sureño (Chanka)</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         UBICACIÓN
+    ====================================================== -->
+    <section id="ubicacion" class="section section-location">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 reveal">
+                    <span class="section-label">UBICACIÓN</span>
+                    <h2>Estamos en <span>San José de Secce.</span></h2>
+                    <p>Nuestra institución se encuentra ubicada en el distrito de Santillana, provincia de Huanta, departamento de Ayacucho.</p>
+                    
+                    <div class="location-details">
+                        <div class="location-detail">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <span>Dirección</span>
+                                <strong>Jr. 28 de Julio S/N</strong>
+                            </div>
+                        </div>
+                        <div class="location-detail">
+                            <i class="fa-solid fa-map"></i>
+                            <div>
+                                <span>Distrito</span>
+                                <strong>Santillana · Huanta · Ayacucho</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7 reveal">
+                    <div class="map-card">
+                        <div class="map-placeholder">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h3>I.E. José Santos Figueroa</h3>
+                            <p>San José de Secce, Santillana, Huanta, Ayacucho</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Institucion+Educativa+Jose+Santos+Figueroa+San+Jose+de+Secce" target="_blank" rel="noopener noreferrer" class="map-button">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                Ver ubicación
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         CONTACTO
+    ====================================================== -->
+    <section id="contacto" class="section section-contact">
+        <img src="img/marca-agua.png" loading="lazy" alt="" class="section-watermark" aria-hidden="true">
+        <div class="container">
+            <div class="section-heading text-center reveal">
+                <span class="section-label">CONTACTO</span>
+                <h2>Mantengamos el <span>contacto.</span></h2>
+                <p>Para información institucional, puede comunicarse con nosotros.</p>
+            </div>
+
+            <div class="row justify-content-center g-4">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <a href="mailto:josafisan@hotmail.com" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <span>CORREO ELECTRÓNICO</span>
+                        <strong>josafisan@hotmail.com</strong>
+                        <i class="fa-solid fa-arrow-right contact-arrow"></i>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <a href="#ubicacion" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <span>UBICACIÓN</span>
+                        <strong>San José de Secce</strong>
+                        <i class="fa-solid fa-arrow-right contact-arrow"></i>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <span>INSTITUCIÓN</span>
+                        <strong>José Santos Figueroa</strong>
+                        <i class="fa-solid fa-star contact-arrow"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         CTA FINAL
+    ====================================================== -->
+    <section class="final-cta">
+        <img src="img/marca-agua.png" loading="lazy" alt="" class="cta-watermark" aria-hidden="true">
+        <div class="container">
+            <div class="final-cta-content reveal">
+                <img src="img/logo-blanco.png" loading="lazy" alt="Logo I.E. José Santos Figueroa" class="cta-logo">
+                <span class="section-label">I.E. JOSÉ SANTOS FIGUEROA</span>
+                <h2>Educación que transforma.</h2>
+                <p>Identidad que nos une, valores que nos fortalecen y futuro que construimos juntos.</p>
+                <a href="#inicio" class="btn-cta">
+                    Volver al inicio <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <div class="footer-brand">
+                        <img src="img/logo-blanco.png" loading="lazy" alt="Logo institucional">
+                        <div>
+                            <strong>JOSÉ SANTOS FIGUEROA</strong>
+                            <span>Institución Educativa</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Comunidad educativa comprometida con la formación integral, la identidad cultural, la innovación y el desarrollo de nuestros estudiantes.
+                    </p>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#historia">Historia</a></li>
+                        <li><a href="#educacion">Educación</a></li>
+                        <li><a href="#actividades">Actividades</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-4">
+                    <h4>Información</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>San José de Secce, Santillana, Huanta, Ayacucho</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:josafisan@hotmail.com">josafisan@hotmail.com</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-school"></i>
+                            <span>Educación Secundaria · JEC</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="currentYear"></span> I.E. José Santos Figueroa. Todos los derechos reservados.</span>
+                <span>San José de Secce · Ayacucho</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================
+         BOTÓN VOLVER ARRIBA
+    ====================================================== -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- =====================================================
+         BOOTSTRAP JS
+    ====================================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- =====================================================
+         JAVASCRIPT PRINCIPAL
+    ====================================================== -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
